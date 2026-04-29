@@ -1,0 +1,24 @@
+[project]
+name = "alation-a2a"
+version = "0.1.0"
+description = "A2A (Agent2Agent) wrapper over Alation AI agents, deployed as Azure Functions serverless middleware"
+requires-python = ">=3.11,<3.13"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
